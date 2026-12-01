@@ -1,0 +1,14 @@
+HK COFFEE
+Open on your computer
+1. Right-click the ZIP and choose Extract All.
+2. Open the extracted folder and double-click index.html. Keep the folders beside it.
+
+Publish on GitHub Pages
+1. Create or open a GitHub repository.
+2. Upload the contents of this folder. index.html and assets should be visible on the first page of the repository. Commit the upload.
+3. Open Settings > Pages. Under Build and deployment, choose Deploy from a branch. Select the branch you uploaded to (usually main), select / (root), and save.
+4. When the deployment finishes, open the website link shown on that Pages screen.
+
+If GitHub limits how many files you can upload in one batch, upload the folders in smaller batches, preserving the same folder structure.
+
+The cart and checkout are demonstrations. Orders, payments and emails are not sent.

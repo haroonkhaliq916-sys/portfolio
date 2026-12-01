@@ -1,0 +1,48 @@
+.demo {
+  --bg: #0a1720;
+  --panel: #112b34;
+  --line: #3a5860;
+  --text: #f5f4e8;
+  --muted: #bfd3d1;
+  --accent: #bcefc5;
+  --ink: #102421;
+}
+.demo-header { border-bottom: 1px solid var(--line); background: var(--panel); }
+.demo-brand-row { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1.1rem; padding-top: .6rem; }
+.demo-brand { font-size: 1.45rem; text-decoration: none; }
+.demo-brand em { color: var(--accent); }
+.demo-label {
+  color: var(--ink);
+  background: var(--accent);
+  padding: .15rem .5rem;
+  border-radius: 5px;
+  font: .77rem/1.5 Plex, monospace;
+  margin: 0;
+}
+.demo-back { margin-inline-start: auto; }
+.demo-header .site-nav { padding-bottom: .35rem; }
+.demo-hero {
+  padding-block: clamp(3.2rem, 9vw, 8rem);
+  background: radial-gradient(ellipse at 86% 60%, #284e48, transparent 62%);
+}
+.demo-hero h1 { font-size: clamp(3rem, 9vw, 7.1rem); margin-bottom: .65rem; }
+.demo-hero h1 em { color: var(--accent); }
+.demo-hero .actions { margin-top: 1rem; }
+.demo-content > p { color: var(--muted); max-width: 62ch; margin-top: .65rem; }
+.demo-crisis, .demo-solutions { display: grid; gap: 1rem; }
+.demo-crisis { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+.demo-solutions { grid-template-columns: repeat(3, minmax(0,1fr)); margin-top: 1rem; }
+.demo-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; }
+.demo-card > p { color: var(--muted); margin-top: .45rem; }
+.demo-chart { margin-top: .7rem; padding: 0; list-style: none; }
+.demo-chart li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .25rem .8rem; margin-top: .75rem; }
+.demo-chart strong { color: var(--accent); }
+.demo-chart .bar { grid-column: 1 / -1; background: #334f56; border-radius: 6px; overflow: hidden; }
+.demo-chart .bar span { display: block; width: var(--share); height: .55rem; background: var(--accent); }
+.demo-checklist { border: 1px solid var(--line); border-radius: 10px; max-width: 42rem; margin: 1rem 0 0; min-inline-size: 0; }
+.demo-checklist label { min-height: 44px; display: flex; align-items: start; gap: .65rem; padding-block: .45rem; }
+.demo-checklist input { accent-color: var(--accent); width: 20px; height: 20px; flex: 0 0 auto; margin: .15rem 0 0; }
+@media (max-width: 700px) {
+  .demo-crisis, .demo-solutions { grid-template-columns: minmax(0,1fr); }
+  .demo-back { margin-inline-start: 0; }
+}
